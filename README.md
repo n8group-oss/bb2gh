@@ -15,6 +15,10 @@
 - **Enterprise ready**: Supports GitHub Enterprise Cloud, Data Residency, and Enterprise Server
 - **Resilient**: Checkpoint/resume capability, rollback options
 
+## Using the CLI or Shyftport
+
+This README describes the standalone bb2gh CLI, including its Enterprise Server and data-residency options. N8 Group also provides the Shyftport migration platform. Its Bitbucket integration targets organizations hosted on github.com and recreates open pull requests. For a platform deployment, check the supported source and target editions in the [Shyftport Bitbucket migration guide](https://shyftport.dev/en/bitbucket-to-github-migration) and the [capability matrix](https://shyftport.dev/en/capabilities).
+
 ## Requirements
 
 - Python >= 3.11
