@@ -19,6 +19,8 @@
 
 This README describes the standalone bb2gh CLI, including its Enterprise Server and data-residency options. N8 Group also provides the Shyftport migration platform. Its Bitbucket integration targets organizations hosted on github.com and recreates open pull requests. For a platform deployment, check the supported source and target editions in the [Shyftport Bitbucket migration guide](https://shyftport.dev/en/bitbucket-to-github-migration) and the [capability matrix](https://shyftport.dev/en/capabilities).
 
+Before moving a batch, choose a repository with open pull requests and confirm how reviewers and comments appear in GitHub. [Estimate the migration scope with Shyftport](https://shyftport.dev/en/calculator?utm_source=github&utm_medium=readme&utm_campaign=bb2gh).
+
 ## Requirements
 
 - Python >= 3.11
