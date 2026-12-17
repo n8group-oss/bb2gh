@@ -21,6 +21,14 @@ This README describes the standalone bb2gh CLI, including its Enterprise Server 
 
 Before moving a batch, choose a repository with open pull requests and confirm how reviewers and comments appear in GitHub. [Estimate the migration scope with Shyftport](https://shyftport.dev/en/calculator?utm_source=github&utm_medium=readme&utm_campaign=bb2gh).
 
+For a Bitbucket Cloud workspace, the separate readiness CLI reports repository sizes and wiki usage. Set `BITBUCKET_TOKEN` and, for an Atlassian API token, `BITBUCKET_EMAIL`.
+
+```sh
+shyftport-readiness bitbucket example-workspace --output bitbucket.md
+```
+
+[Install the Python CLI](https://github.com/n8group-oss/shyftport-migration-readiness#run-locally) · [Run the free GitHub Action](https://github.com/marketplace/actions/shyftport-gitlab-migration-readiness)
+
 ## Requirements
 
 - Python >= 3.11
